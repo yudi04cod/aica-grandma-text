@@ -2,7 +2,7 @@
 import os
 
 LINE = (
-    "Dear, I liked your photo 47 times. The button kept moving. "
+    "Dear, I liked your photo 47 times — the button kept dodging. "
     "Also, how do I un-send soup to your cousin?"
 )
 
